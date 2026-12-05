@@ -1,0 +1,36 @@
+{
+  "name": "grok-commit",
+  "version": "1.0.0",
+  "description": "Generate Conventional Commit messages from staged changes with Grok (xAI).",
+  "type": "module",
+  "bin": {
+    "grok-commit": "bin/grok-commit.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "grok",
+    "xai",
+    "git",
+    "commit",
+    "conventional-commits",
+    "cli"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/myn4ki/grok-commit.git"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "homepage": "https://github.com/myn4ki/grok-commit#readme",
+  "bugs": {
+    "url": "https://github.com/myn4ki/grok-commit/issues"
+  }
+}
